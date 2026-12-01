@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>okozukae（おこづかえ）｜離れて暮らす親御さんに、地域の若い話し相手を</title>
+<meta name="description" content="地域の若い人が、ひとりで暮らす親御さんのお宅を訪ねて、1時間のおしゃべりと身の回りのお手伝いをします。訪問のたびに写真とひとことでご様子をご家族のLINEへ。堺市北区から、12月中に受付開始予定。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://okozukae.jp/">
+<meta property="og:title" content="okozukae（おこづかえ）｜離れて暮らす親御さんに、地域の若い話し相手を">
+<meta property="og:description" content="1時間のおしゃべりと身の回りのお手伝い。訪問のたびに写真とひとことでご様子をご家族のLINEへ。はじめての1回は1,600円。">
+<meta property="og:image" content="https://okozukae.jp/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Zen+Maru+Gothic:wght@700&display=swap">
+<style>
+:root{--bg:#fffaf3;--band:#fdeedd;--tint:#fff1e3;--card:#ffffff;--line:#f0e0cc;--ink:#2b2a27;--ink2:#4a463f;--muted:#5e5a52;--head:#1f2a24;--green:#2f6f4f;--green2:#1f4f37;--orange:#c2510f;--orange2:#9e410c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'BIZ UDPGothic','Hiragino Sans','Noto Sans JP',sans-serif;font-size:17px;line-height:1.8;font-feature-settings:'palt' 1}
+a{color:var(--green)}a:hover{color:var(--green2)}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Zen Maru Gothic','BIZ UDPGothic',sans-serif;color:var(--head);line-height:1.4;margin:0}
+header{background:var(--band)}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;padding-top:18px}
+.mark{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.mark b{font-family:'Zen Maru Gothic',sans-serif;font-size:32px;color:var(--green);letter-spacing:.01em}
+.mark span{font-size:15px;font-weight:700;color:var(--muted)}
+.tag{font-size:14px;font-weight:700;color:var(--green)}
+.hero{padding:28px 0 36px}
+.hero h1{font-size:clamp(30px,6.4vw,48px)}
+.lead{margin:14px 0 0;font-size:18px;color:#3e3b35;max-width:36em}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:22px 0 0}
+.price{background:var(--card);border:2px solid var(--orange);border-radius:16px;padding:10px 18px}
+.price p{margin:0;font-size:14px;font-weight:700}
+.price strong{font-size:34px;color:var(--orange);line-height:1.3}
+.price small{font-size:16px;font-weight:700;color:var(--orange)}
+.price em{font-style:normal;font-size:15px;font-weight:700;color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;border-radius:999px;font-weight:700;font-size:18px;text-decoration:none}
+.btn-main{background:var(--orange);color:#fff}.btn-main:hover{background:var(--orange2);color:#fff}
+.btn-sub{background:var(--card);color:var(--green);border:2px solid var(--green)}.btn-sub:hover{color:var(--green2);border-color:var(--green2)}
+.note{margin:12px 0 0;font-size:15px;color:var(--muted)}
+section{padding:40px 0 4px}
+section h2{font-size:clamp(24px,4.4vw,30px);margin-bottom:16px}
+.worry{background:var(--tint);border-radius:20px;padding:20px 22px}
+.worry ul,.checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:8px 20px}
+.worry li,.checks li{display:flex;gap:10px;align-items:flex-start}
+.worry svg,.checks svg{flex:none;margin-top:5px;color:var(--orange)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.card h3{font-family:'BIZ UDPGothic',sans-serif;font-size:19px;display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.card h3 svg{color:var(--green);flex:none}
+.card p{margin:0;color:var(--ink2);font-size:16px}
+.table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-size:16px}
+.table th,.table td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.table th{background:var(--band);font-size:14px}
+.table td:last-child,.table th:last-child{text-align:right;white-space:nowrap}
+.table td:last-child{font-weight:700;color:var(--orange)}
+.table td small{display:block;color:var(--muted);font-size:14px}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.doc{display:block;background:var(--card);border:2px solid var(--green);border-radius:18px;padding:16px 20px;text-decoration:none;color:var(--ink)}
+.doc:hover{border-color:var(--green2);color:var(--ink)}
+.doc b{display:block;font-size:19px;color:var(--green)}
+.doc span{font-size:15px;color:var(--ink2)}
+.contact{background:var(--card);border:2px solid var(--orange);border-radius:24px;padding:24px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.contact dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;flex:1 1 360px}
+.contact dt{font-weight:700}
+.contact dd{margin:0}
+.qr{flex:none;text-align:center}
+.qr img{width:150px;height:150px;display:block;margin:0 auto 4px}
+.qr span{font-size:14px;font-weight:700;color:var(--orange)}
+footer{margin-top:40px;padding:22px 0 30px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer p{margin:0 0 4px}
+@media (max-width:560px){body{font-size:16px}.btn{width:100%}.contact{padding:20px}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><a class="mark" href="https://okozukae.jp/"><b>okozukae</b><span>おこづかえ</span></a><span class="tag">堺市北区の見守り・話し相手サービス</span></div>
+<div class="hero">
+<h1>離れて暮らす親御さんに、<br>地域の若い話し相手を。</h1>
+<p class="lead">地域の若い人が、ひとりで暮らす親御さんのお宅を訪ねて、1時間おしゃべりをします。身の回りのちょっとした用事もお手伝いし、訪問のたびに写真とひとことでご様子をご家族のLINEにお届けします。</p>
+<div class="prices">
+<div class="price"><p>はじめての1回</p><strong>1,600</strong><small>円</small><em>でお試し</em></div>
+<div class="price"><p>見守りプラン</p><small>月</small><strong>6,000</strong><small>円</small><em>から</em></div>
+</div>
+<div class="cta"><a class="btn btn-main" href="https://line.me/R/ti/p/@552tcwxn">LINEで相談する</a><a class="btn btn-sub" href="#docs">説明書を読む</a></div>
+<p class="note">12月中に受付を始める予定です。年末のご帰省の前に、お早めにご相談ください。</p>
+</div>
+</div>
+</header>
+
+<main class="wrap">
+<section aria-labelledby="h-worry">
+<h2 id="h-worry">こんなお悩みありませんか？</h2>
+<div class="worry"><ul>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>親が一日、だれとも話していない</li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>重い荷物や草取りを我慢している</li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>会いに行けるのは、年に数回だけ</li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>電話の「元気やで」が本当か心配</li>
+</ul></div>
+</section>
+
+<section aria-labelledby="h-what">
+<h2 id="h-what">地域の若い人が、1時間お伺いします</h2>
+<div class="cards">
+<div class="card"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-4 3.5V16H4z"/><path d="M8 9.5h8"/><path d="M8 12.5h5"/></svg>おしゃべり</h3><p>昔の話や今日のできごとを、ゆっくりお聞きします。</p></div>
+<div class="card"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg>ちょっとした用事</h3><p>荷物運びや庭の草取り、買い物の付き添いなど、身の回りのお手伝いをします。</p></div>
+<div class="card"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>ご家族へのご報告</h3><p>見守りプランでは、訪問のたびに写真とひとことをLINEでお届けします。月末には1か月のまとめも。</p></div>
+</div>
+</section>
+
+<section aria-labelledby="h-price">
+<h2 id="h-price">料金</h2>
+<div class="tablebox"><table class="table">
+<thead><tr><th>メニュー</th><th>料金</th></tr></thead>
+<tbody>
+<tr><td>お試し<small>はじめての1回・1時間。写真のご報告つき</small></td><td>1,600円</td></tr>
+<tr><td>見守りプラン 月2回<small>各1時間。最初の月は4,000円</small></td><td>月6,000円</td></tr>
+<tr><td>見守りプラン 毎週<small>月4回まで・各1時間。最初の月は8,000円</small></td><td>月10,000円</td></tr>
+<tr><td>お話し相手<small>1回1時間</small></td><td>2,500円</td></tr>
+<tr><td>お手伝い＋お話し相手<small>1回1時間</small></td><td>2,800円</td></tr>
+</tbody>
+</table></div>
+<p class="note">お支払いは前払い（カード・PayPay・現金）。料金はどなたも同じです。延長やキャンセルの決まりは、ご利用ガイドに書いています。</p>
+</section>
+
+<section aria-labelledby="h-safe">
+<h2 id="h-safe">安心してご利用いただくために</h2>
+<ul class="checks">
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>はじめのうちは、運営者の浅香が自分でお伺いします。</li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>伺うのは、身分証と顔写真で登録し、研修に合格した人だけです。</li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>お金・通帳・鍵には触れません。介護はいたしません。</li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>写真はご家族のLINEにだけお送りします。SNSには載せません。</li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>縛りはなく、いつでもやめられます。入院のときは料金なしでお休みできます。</li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>受付を始めるまでに、事業用の保険に加入します。</li>
+</ul>
+</section>
+
+<section id="docs" aria-labelledby="h-docs">
+<h2 id="h-docs">説明書とアンケート</h2>
+<div class="docs">
+<a class="doc" href="/flyer.pdf"><b>説明書（2ページ）</b><span>まずはこちら。サービスの内容と料金をひと目で。</span></a>
+<a class="doc" href="/guide.pdf"><b>ご利用ガイド（5ページ）</b><span>お申し込みの流れ、キャンセル、解約、よくある質問まで。</span></a>
+<a class="doc" href="https://forms.gle/qq8uDgBFNLZ48NjP7"><b>アンケート（約2分）</b><span>親御さんのことで気になっていることを、聞かせてください。</span></a>
+</div>
+</section>
+
+<section aria-labelledby="h-contact">
+<h2 id="h-contact">ご相談・お問い合わせ</h2>
+<div class="contact">
+<dl>
+<dt>LINE</dt><dd><a href="https://line.me/R/ti/p/@552tcwxn">@552tcwxn</a>（いちばん早くお返事できます）</dd>
+<dt>お電話</dt><dd><a href="tel:08087230077">080-8723-0077</a>（受付10〜18時）</dd>
+<dt>メール</dt><dd><a href="mailto:okozukae@gmail.com">okozukae@gmail.com</a></dd>
+<dt>Instagram</dt><dd><a href="https://www.instagram.com/okozukae.0614/">@okozukae.0614</a></dd>
+<dt>対象地域</dt><dd>大阪府（まずは堺市北区から。ほかの地域はLINEでご案内します）</dd>
+</dl>
+<div class="qr"><img src="/line-qr.png" alt="okozukae公式LINEの友だち追加用QRコード" width="150" height="150"><span>LINEで友だち追加</span></div>
+</div>
+<p class="note">急病や事故のときは、119番にお電話ください。</p>
+</section>
+</main>
+
+<footer><div class="wrap"><p>okozukae（おこづかえ）　運営：浅香 宏明</p><p>内容は受付開始までに変わることがあります。</p></div></footer>
+</body>
+</html>
