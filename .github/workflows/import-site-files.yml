@@ -1,0 +1,31 @@
+name: import-site-files
+on:
+  push:
+    paths:
+      - '.github/workflows/import-site-files.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download site files from Google Drive
+        run: |
+          curl -fsSL -o /tmp/site.zip "https://drive.usercontent.google.com/download?id=1sA3vgcELl2ivKPPcOhZzZyw_cvTj2rVp&export=download&confirm=t"
+          echo "5ec79a3587d8bc6bfe3c37e5c46d69de12b2ad558004fa0728c288adea85e488  /tmp/site.zip" | sha256sum -c -
+          unzip -o /tmp/site.zip -d .
+          ls -la
+      - name: Commit files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html CNAME flyer.pdf guide.pdf line-qr.png og.png
+          git commit -m "サイトのファイルを追加" || echo "no changes"
+          git push
+      - name: Rebuild GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
