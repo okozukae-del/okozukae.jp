@@ -14,8 +14,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download site files from Google Drive
         run: |
-          curl -fsSL -o /tmp/site.zip "https://drive.usercontent.google.com/download?id=1hcHcBF_7dH1Qe2aF9dgKgyp7wbRmvlFG&export=download&confirm=t"
-          echo "5cef90fbee05aef60d3ec548bd4371914fa008a250ffefff0407bc94390bce47  /tmp/site.zip" | sha256sum -c -
+          curl -fsSL -o /tmp/site.zip "https://drive.usercontent.google.com/download?id=1wI3CJ_eNGdyj3fE8RIlgVlChFOjUw5ea&export=download&confirm=t"
+          echo "d38cb80fd39d51ab554c835e779a3f794b5c08655c273dc2eb31eff5cde725a4  /tmp/site.zip" | sha256sum -c -
           unzip -o /tmp/site.zip -d .
           ls -la
       - name: Commit files
@@ -23,7 +23,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "丸い写真を引きの写真に差し替え" || echo "no changes"
+          git commit -m "料金メニューを押すとその内容が開くようにする" || echo "no changes"
           git push
       - name: Rebuild GitHub Pages
         env:
