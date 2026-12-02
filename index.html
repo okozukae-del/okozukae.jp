@@ -103,6 +103,25 @@ footer p{margin:0 0 4px}
 .info th,.info td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 .info th{width:8em;background:var(--band);font-size:14px;white-space:nowrap}
 .legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 8px}
+html{scroll-behavior:smooth}
+a.price{display:block;text-decoration:none;color:inherit;transition:transform .15s}
+a.price:hover{transform:translateY(-2px)}
+.more{display:inline-block;margin-left:6px;font-size:13px;font-weight:700;color:var(--green);white-space:nowrap}
+.mlist{display:grid;gap:10px}
+.mi{background:var(--card);border:1px solid var(--line);border-radius:18px;scroll-margin-top:16px;transition:box-shadow .2s}
+.mi[open]{border-color:var(--orange);box-shadow:0 6px 18px rgba(194,81,15,.12)}
+.mi summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:baseline;padding:14px 18px}
+.mi summary::-webkit-details-marker{display:none}
+.mi .nm{font-weight:700;font-size:17px}
+.mi .pr{font-weight:700;color:var(--orange);font-size:18px;white-space:nowrap;text-align:right}
+.mi .sm{font-size:14px;color:var(--muted)}
+.mi .tg{font-size:13px;font-weight:700;color:var(--green);white-space:nowrap;text-align:right}
+.mi .tg::after{content:" ▼";font-size:11px}
+.mi[open] .tg::after{content:" ▲"}
+.mi[open] .tg .o{display:none}.mi:not([open]) .tg .c{display:none}
+.mi .bd{padding:0 18px 16px;border-top:1px dashed var(--line)}
+.mi .for{margin:12px 0 6px;font-size:14px;font-weight:700;color:var(--green)}
+.mi ul{margin:0;padding-left:1.3em}.mi li{margin:0 0 4px}
 @media (max-width:720px){.me{grid-template-columns:1fr;padding:18px}.me img,.me .ph{max-width:340px}}
 @media (max-width:560px){body{font-size:16px}.btn{width:100%}.contact{padding:20px}}
 </style>
@@ -115,8 +134,8 @@ footer p{margin:0 0 4px}
 <h1><span class="nb">離れて暮らす</span><span class="nb">親御さんに、</span><br><span class="nb">地域の若い</span><span class="nb">話し相手を。</span></h1>
 <p class="lead">地域の若い人が、ひとりで暮らす親御さんのお宅を訪ねて、1時間おしゃべりをします。身の回りのちょっとした用事もお手伝いし、訪問のたびに写真とひとことでご様子をご家族のLINEにお届けします。</p>
 <div class="prices">
-<div class="price"><p>はじめての1回</p><strong>1,600</strong><small>円</small><em>でお試し</em></div>
-<div class="price"><p>見守りプラン</p><small>月</small><strong>6,000</strong><small>円</small><em>から</em></div>
+<a class="price" href="#m-trial"><p>はじめての1回<span class="more">くわしく ›</span></p><strong>1,600</strong><small>円</small><em>でお試し</em></a>
+<a class="price" href="#m-plan2"><p>見守りプラン<span class="more">くわしく ›</span></p><small>月</small><strong>6,000</strong><small>円</small><em>から</em></a>
 </div>
 <div class="host"><img src="asaka_icon.jpg" alt="運営者の浅香宏明" width="76" height="76"><p>堺市北区の18歳、<b>浅香 宏明</b>が、ひとりで始めたサービスです。<br>はじめのうちは、私が自分でお伺いします。</p></div>
 <div class="cta"><a class="btn btn-main" href="https://line.me/R/ti/p/@552tcwxn">LINEで相談する</a><a class="btn btn-sub" href="#docs">説明書を読む</a></div>
@@ -180,17 +199,30 @@ footer p{margin:0 0 4px}
 
 <section aria-labelledby="h-price">
 <h2 id="h-price">料金</h2>
-<div class="tablebox"><table class="table">
-<thead><tr><th>メニュー</th><th>料金</th></tr></thead>
-<tbody>
-<tr><td>お試し<small>はじめての1回・1時間。写真のご報告つき</small></td><td>1,600円</td></tr>
-<tr><td>見守りプラン 月2回<small>各1時間。最初の月は4,000円</small></td><td>月6,000円</td></tr>
-<tr><td>見守りプラン 毎週<small>月4回まで・各1時間。月末の振り返り動画つき。最初の月は8,000円</small></td><td>月10,000円</td></tr>
-<tr><td>お話し相手<small>1回1時間</small></td><td>2,500円</td></tr>
-<tr><td>お手伝い＋お話し相手<small>1回1時間</small></td><td>2,800円</td></tr>
-</tbody>
-</table></div>
-<p class="note">お支払いは前払い（カード・PayPay・現金。現金のときは200円を加えます）。料金はどなたも同じです。延長やキャンセルの決まりは、ご利用ガイドに書いています。</p>
+<p class="note" style="margin:-4px 0 12px">メニューを押すと、くわしい内容が開きます。</p>
+<div class="mlist">
+<details class="mi" id="m-trial" name="menu">
+<summary><span class="nm">お試し</span><span class="pr">1,600円</span><span class="sm">はじめての1回・1時間。写真のご報告つき</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
+<div class="bd"><p class="for">はじめて頼むのが不安な方に</p><ul><li>「お話し相手」か「お手伝い＋お話し相手」を、はじめて使うときに1回だけ、この料金でお試しいただけます。</li><li>はじめのうちは、運営者の浅香がお伺いします。</li><li>終わったら、写真とひとことで、ご家族のLINEにご様子をお知らせします。</li><li>合わなければ、それで終わりです。続けるかどうかは、あとで決めていただけます。</li></ul></div>
+</details>
+<details class="mi" id="m-plan2" name="menu">
+<summary><span class="nm">見守りプラン 月2回</span><span class="pr">月6,000円</span><span class="sm">各1時間。最初の月は4,000円</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
+<div class="bd"><p class="for">月に何回か、ご様子を見てほしい方に</p><ul><li>毎回「お手伝い＋お話し相手」の1時間です。</li><li>訪問のたびに、写真とひとことをご家族のLINEにお送りします。</li><li>予定が合えば、なるべく前回と同じ担い手が伺います。</li><li>12時間前までにご連絡いただければ、同じ月の別の日に振り替えます。</li><li>縛りはありません。入院などのときは、最大2か月まで料金なしでお休みできます。</li></ul></div>
+</details>
+<details class="mi" id="m-plan4" name="menu">
+<summary><span class="nm">見守りプラン 毎週</span><span class="pr">月10,000円</span><span class="sm">月4回まで・各1時間。最初の月は8,000円</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
+<div class="bd"><p class="for">毎週、顔を見に行ってほしい方に</p><ul><li>「月2回」の内容がすべてつきます。1回あたりは2,500円です。</li><li>月末に、その月の写真や短い動画をつなげた<strong>振り返り動画</strong>を、ご家族のLINEにお届けします。</li><li>5週目がある月は、その週はお休みです。</li><li>月2回と毎週の切り替えは、翌月から自由です。</li></ul></div>
+</details>
+<details class="mi" id="m-talk" name="menu">
+<summary><span class="nm">お話し相手</span><span class="pr">2,500円</span><span class="sm">1回ずつのご依頼・1時間</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
+<div class="bd"><p class="for">ときどき、話し相手がほしい方に</p><ul><li>昔の話や今日のできごとを、ゆっくりお聞きします。</li><li>ご家族への写真のご報告は、見守りプランとお試しでお付けしています。</li></ul></div>
+</details>
+<details class="mi" id="m-help" name="menu">
+<summary><span class="nm">お手伝い＋お話し相手</span><span class="pr">2,800円</span><span class="sm">1回ずつのご依頼・1時間</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
+<div class="bd"><p class="for">ちょっとした用事を頼みたい方に</p><ul><li>荷物運び、庭の草取り、買い物の付き添いなどのお手伝いと、おしゃべりをします。</li><li>お引き受けできないこと：お金・通帳・鍵を預かること、医療行為や介護、高い所の作業・電気工事・刃物や機械を使う作業。</li><li>お手伝いが始まってから、内容を変えたり足したりすることはできません。</li></ul></div>
+</details>
+</div>
+<p class="note">お支払いは前払い（カード・PayPay・現金。現金のときは200円を加えます）。料金はどなたも同じです。どのメニューも、時間をのばすときは30分1,500円、1時間2,300円〜。伺う時間まで12時間を切ってからのお申し込みは、お急ぎ料金500円を加えます。キャンセルの決まりは<a href="/tokushoho.html">特定商取引法に基づく表記</a>と<a href="/guide.pdf">ご利用ガイド</a>にあります。</p>
 </section>
 
 <section aria-labelledby="h-safe">
@@ -258,5 +290,21 @@ footer p{margin:0 0 4px}
 </main>
 
 <footer><div class="wrap"><p class="legal"><a href="/terms.html">利用規約</a><a href="/privacy.html">プライバシーポリシー</a><a href="/tokushoho.html">特定商取引法に基づく表記</a></p><p>okozukae（おこづかえ）　運営：浅香 宏明</p><p>© 2026 okozukae</p></div></footer>
+<script>
+(function(){
+  function openMenu(id, scroll){
+    var d=document.getElementById(id); if(!d||d.tagName!=='DETAILS') return;
+    document.querySelectorAll('details.mi').forEach(function(x){ if(x!==d) x.open=false; });
+    d.open=true; if(scroll) d.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  document.querySelectorAll('a[href^="#m-"]').forEach(function(a){
+    a.addEventListener('click',function(e){ e.preventDefault(); var id=a.getAttribute('href').slice(1); history.replaceState(null,'','#'+id); openMenu(id,true); });
+  });
+  document.querySelectorAll('details.mi').forEach(function(d){
+    d.addEventListener('toggle',function(){ if(d.open){ document.querySelectorAll('details.mi').forEach(function(x){ if(x!==d) x.open=false; }); } });
+  });
+  if(location.hash.indexOf('#m-')===0) openMenu(location.hash.slice(1),true);
+})();
+</script>
 </body>
 </html>
