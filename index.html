@@ -75,6 +75,34 @@ section h2{font-size:clamp(24px,4.4vw,30px);margin-bottom:16px}
 .qr span{font-size:14px;font-weight:700;color:var(--orange)}
 footer{margin-top:40px;padding:22px 0 30px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
 footer p{margin:0 0 4px}
+.host{display:flex;align-items:center;gap:14px;margin:22px 0 0;background:rgba(255,255,255,.7);border:1px solid var(--line);border-radius:999px;padding:8px 18px 8px 8px;max-width:560px}
+.host img,.host .ph{flex:none;width:56px;height:56px;border-radius:50%;object-fit:cover}
+.host p{margin:0;font-size:15px;line-height:1.6}
+.host b{color:var(--green)}
+.me{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px}
+.me img,.me .ph{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+.me h3{font-size:24px;margin-bottom:4px}
+.me .role{margin:0 0 12px;font-size:15px;font-weight:700;color:var(--green)}
+.me p{margin:0 0 12px}
+.me .sign{font-family:'Zen Maru Gothic',sans-serif;font-size:20px;color:var(--head);margin:4px 0 0;text-align:right}
+.facts{list-style:none;margin:14px 0 0;padding:14px 0 0;border-top:1px dashed var(--line);display:grid;gap:6px;font-size:15px}
+.facts li{display:flex;gap:8px}.facts b{flex:none;min-width:5.5em;color:var(--muted)}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:f}
+.flow li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px}
+.flow li::before{counter-increment:f;content:counter(f);display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--orange);color:#fff;font-weight:700;margin-bottom:8px}
+.flow b{display:block;font-size:18px;margin-bottom:4px}
+.flow span{font-size:15px;color:var(--ink2)}
+.faq{display:grid;gap:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;gap:10px}
+.faq summary::before{content:"Q";color:var(--orange);font-family:'Zen Maru Gothic',sans-serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq details p{margin:8px 0 0 1.6em;color:var(--ink2)}
+.info{width:100%;border-collapse:collapse;background:var(--card);font-size:16px}
+.info th,.info td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.info th{width:8em;background:var(--band);font-size:14px;white-space:nowrap}
+.legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 8px}
+@media (max-width:720px){.me{grid-template-columns:1fr;padding:18px}.me img,.me .ph{max-width:340px}}
 @media (max-width:560px){body{font-size:16px}.btn{width:100%}.contact{padding:20px}}
 </style>
 </head>
@@ -89,6 +117,7 @@ footer p{margin:0 0 4px}
 <div class="price"><p>はじめての1回</p><strong>1,600</strong><small>円</small><em>でお試し</em></div>
 <div class="price"><p>見守りプラン</p><small>月</small><strong>6,000</strong><small>円</small><em>から</em></div>
 </div>
+<div class="host"><img src="asaka_face.jpg" alt="運営者の浅香宏明" width="56" height="56"><p>堺市北区の18歳、<b>浅香 宏明</b>が、ひとりで始めたサービスです。<br>はじめのうちは、私が自分でお伺いします。</p></div>
 <div class="cta"><a class="btn btn-main" href="https://line.me/R/ti/p/@552tcwxn">LINEで相談する</a><a class="btn btn-sub" href="#docs">説明書を読む</a></div>
 <p class="note">12月中に受付を始める予定です。年末のご帰省の前に、お早めにご相談ください。</p>
 </div>
@@ -113,6 +142,39 @@ footer p{margin:0 0 4px}
 <div class="card"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg>ちょっとした用事</h3><p>荷物運びや庭の草取り、買い物の付き添いなど、身の回りのお手伝いをします。</p></div>
 <div class="card"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>ご家族へのご報告</h3><p>見守りプランでは、訪問のたびに写真とひとことをLINEでお届けします。毎週のプランには、月末に1か月を振り返る短い動画もつきます。</p></div>
 </div>
+</section>
+
+<section aria-labelledby="h-me">
+<h2 id="h-me">はじめまして、運営の浅香です</h2>
+<div class="me">
+<img src="asaka.jpg" alt="okozukae運営者 浅香宏明の写真" width="800" height="1000" loading="lazy">
+<div>
+<h3>浅香 宏明</h3>
+<p class="role">okozukae 運営者 ／ 18歳 ／ 堺市北区</p>
+<p>はじめまして。堺市北区に住む、18歳の浅香宏明です。</p>
+<p>小さいころからおじいちゃんっ子で、お年寄りと過ごす時間は、まわりの友だちよりずっと長かったと思います。</p>
+<p>その大好きなおじいちゃんは、いま、ひとりで暮らしています。強がりなので何も言いませんが、きっと寂しがっていると思います。</p>
+<p>うちのおじいちゃんのような方は、ほかの家にもきっとたくさんいる。そう思って、okozukae（おこづかえ）を始めました。</p>
+<p>はじめのうちは、私が自分でお伺いします。どんな人が来るのか分からない、というご不安がいちばん大きいと思うからです。まずはLINEで、親御さんのことを聞かせてください。</p>
+<p class="sign">浅香 宏明</p>
+<ul class="facts">
+<li><b>住まい</b>堺市北区</li>
+<li><b>年齢</b>18歳</li>
+<li><b>活動</b>S-Cubeの起業家輩出プログラム（SIP）に参加（2026年12月〜）</li>
+<li><b>連絡先</b>LINE @552tcwxn ／ 080-8723-0077</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="h-flow">
+<h2 id="h-flow">ご利用の流れ</h2>
+<ol class="flow">
+<li><b>LINEでご相談</b><span>親御さんのご様子や、頼みたいことを教えてください。お電話でもかまいません。</span></li>
+<li><b>日にちを決める</b><span>伺う日時と内容を決めます。住所は、伺う人にだけお伝えします。</span></li>
+<li><b>はじめての1回</b><span>1,600円・1時間。はじめのうちは浅香が伺い、終わったら写真とひとことでご報告します。</span></li>
+<li><b>続けるかを決める</b><span>合えば見守りプランへ。合わなければ、それで終わりです。縛りはありません。</span></li>
+</ol>
 </section>
 
 <section aria-labelledby="h-price">
@@ -142,6 +204,19 @@ footer p{margin:0 0 4px}
 </ul>
 </section>
 
+<section aria-labelledby="h-faq">
+<h2 id="h-faq">よくある質問</h2>
+<div class="faq">
+<details><summary>親が嫌がりそうです。</summary><p>まずは、はじめての1回（1,600円）だけで大丈夫です。合わなければ、それで終わりです。</p></details>
+<details><summary>どんな人が来ますか。</summary><p>はじめのうちは運営者の浅香が伺います。その後は、身分証と顔写真で登録し、研修に合格した地域の大学生などです。</p></details>
+<details><summary>親はスマホを持っていません。</summary><p>大丈夫です。お申し込みもご報告も、ご家族のLINEでやり取りします。</p></details>
+<details><summary>遠くに住んでいても頼めますか。</summary><p>ご家族はどこからでもお申し込みいただけます。伺う先は、まずは堺市北区からです。</p></details>
+<details><summary>写真や動画は誰が見ますか。</summary><p>ご家族のLINEにだけお送りします。SNSには載せません。</p></details>
+<details><summary>途中でやめられますか。</summary><p>はい、いつでもやめられます。入院のときは、料金なしでお休みもできます。</p></details>
+<details><summary>キャンセルするとお金はかかりますか。</summary><p>12時間前までのご連絡なら無料です。それより後は料金の一部がかかります。くわしくはご利用ガイドをご覧ください。</p></details>
+</div>
+</section>
+
 <section id="docs" aria-labelledby="h-docs">
 <h2 id="h-docs">説明書とアンケート</h2>
 <div class="docs">
@@ -165,8 +240,22 @@ footer p{margin:0 0 4px}
 </div>
 <p class="note">急病や事故のときは、119番にお電話ください。</p>
 </section>
+
+<section aria-labelledby="h-info">
+<h2 id="h-info">運営者情報</h2>
+<div class="tablebox"><table class="info">
+<tr><th>サービス名</th><td>okozukae（おこづかえ）</td></tr>
+<tr><th>運営者</th><td>浅香 宏明（個人で運営しています）</td></tr>
+<tr><th>所在地</th><td>〒591-8002 大阪府堺市北区北花田町2丁28 昭栄ビル4階</td></tr>
+<tr><th>電話</th><td>080-8723-0077（受付10〜18時）</td></tr>
+<tr><th>メール</th><td>okozukae@gmail.com</td></tr>
+<tr><th>内容</th><td>ひとりで暮らす方へのお話し相手と、身の回りのお手伝い</td></tr>
+<tr><th>対象地域</th><td>大阪府（まずは堺市北区から）</td></tr>
+</table></div>
+<p class="legal"><a href="/terms.html">利用規約</a><a href="/privacy.html">プライバシーポリシー</a><a href="/tokushoho.html">特定商取引法に基づく表記</a></p>
+</section>
 </main>
 
-<footer><div class="wrap"><p>okozukae（おこづかえ）　運営：浅香 宏明</p><p>内容は受付開始までに変わることがあります。</p></div></footer>
+<footer><div class="wrap"><p class="legal"><a href="/terms.html">利用規約</a><a href="/privacy.html">プライバシーポリシー</a><a href="/tokushoho.html">特定商取引法に基づく表記</a></p><p>okozukae（おこづかえ）　運営：浅香 宏明</p><p>© 2026 okozukae</p></div></footer>
 </body>
 </html>
