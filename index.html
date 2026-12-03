@@ -125,6 +125,12 @@ a.price:hover{transform:translateY(-2px)}
 .mi.rec{border:2px solid var(--orange);background:#fff7ef}
 .badge{display:inline-block;margin-right:8px;padding:1px 10px;border-radius:999px;background:var(--orange);color:#fff;font-size:12px;font-weight:700;vertical-align:2px}
 .mi.rec .sm b{color:var(--orange)}
+.nw{white-space:nowrap}
+.mi .badge{display:table;margin:0 0 5px}
+.mi.gift{border:2px solid var(--green);background:#f2f8f4}
+.mi.gift[open]{border-color:var(--green);box-shadow:0 6px 18px rgba(47,111,79,.14)}
+.badge.g{background:var(--green)}
+.mi.gift .sm b{color:var(--green)}
 @media (max-width:720px){.me{grid-template-columns:1fr;padding:18px}.me img,.me .ph{max-width:340px}}
 @media (max-width:560px){body{font-size:16px}.btn{width:100%}.contact{padding:20px}}
 </style>
@@ -163,7 +169,7 @@ a.price:hover{transform:translateY(-2px)}
 <div class="cards">
 <div class="card"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-4 3.5V16H4z"/><path d="M8 9.5h8"/><path d="M8 12.5h5"/></svg>おしゃべり</h3><p>昔の話や今日のできごとを、ゆっくりお聞きします。</p></div>
 <div class="card"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg>ちょっとした用事</h3><p>荷物運びや庭の草取り、買い物の付き添いなど、身の回りのお手伝いをします。</p></div>
-<div class="card"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>ご家族へのご報告</h3><p>見守りプランでは、訪問のたびに写真とひとことをLINEでお届けします。毎週のプランには、月末に1か月を振り返る短い動画もつきます。</p></div>
+<div class="card"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>ご家族へのご報告</h3><p>見守りプランでは、訪問のたびに写真とひとことをLINEでお届けします。半年プランと毎週のプランには、月末に1か月を振り返る短い動画もつきます。</p></div>
 </div>
 </section>
 
@@ -196,7 +202,7 @@ a.price:hover{transform:translateY(-2px)}
 <li><b>LINEでご相談</b><span>親御さんのご様子や、頼みたいことを教えてください。お電話でもかまいません。</span></li>
 <li><b>日にちを決める</b><span>伺う日時と内容を決めます。住所は、伺う人にだけお伝えします。</span></li>
 <li><b>はじめての1回</b><span>1,600円・1時間。はじめのうちは浅香が伺い、終わったら写真とひとことでご報告します。</span></li>
-<li><b>続けるかを決める</b><span>合えば見守りプランへ。合わなければ、それで終わりです。縛りはありません。</span></li>
+<li><b>続けるかを決める</b><span>合えば見守りプランへ（毎月払いか、半年まとめ払い）。合わなければ、それで終わりです。</span></li>
 </ol>
 </section>
 
@@ -208,14 +214,6 @@ a.price:hover{transform:translateY(-2px)}
 <summary><span class="nm">お試し</span><span class="pr">1,600円</span><span class="sm">はじめての1回・1時間。写真のご報告つき</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
 <div class="bd"><p class="for">はじめて頼むのが不安な方に</p><ul><li>「お話し相手」か「お手伝い＋お話し相手」を、はじめて使うときに1回だけ、この料金でお試しいただけます。</li><li>はじめのうちは、運営者の浅香がお伺いします。</li><li>終わったら、写真とひとことで、ご家族のLINEにご様子をお知らせします。</li><li>合わなければ、それで終わりです。続けるかどうかは、あとで決めていただけます。</li></ul></div>
 </details>
-<details class="mi" id="m-plan2" name="menu">
-<summary><span class="nm">見守りプラン 月2回</span><span class="pr">月6,000円</span><span class="sm">各1時間。最初の月は4,000円</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
-<div class="bd"><p class="for">月に何回か、ご様子を見てほしい方に</p><ul><li>毎回「お手伝い＋お話し相手」の1時間です。</li><li>訪問のたびに、写真とひとことをご家族のLINEにお送りします。</li><li>予定が合えば、なるべく前回と同じ担い手が伺います。</li><li>12時間前までにご連絡いただければ、同じ月の別の日に振り替えます。</li><li>縛りはありません。入院などのときは、最大2か月まで料金なしでお休みできます。</li></ul></div>
-</details>
-<details class="mi rec" id="m-plan4" name="menu">
-<summary><span class="nm"><span class="badge">おすすめ</span>見守りプラン 毎週</span><span class="pr">月10,000円</span><span class="sm">月4回まで・各1時間。<b>1回あたり2,500円でいちばんお得</b>。最初の月は8,000円</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
-<div class="bd"><p class="for">毎週、顔を見に行ってほしい方に</p><ul><li>「月2回」の内容がすべてつきます。1回あたりは2,500円です。</li><li>月末に、その月の写真や短い動画をつなげた<strong>振り返り動画</strong>を、ご家族のLINEにお届けします。</li><li>5週目がある月は、その週はお休みです。</li><li>月2回と毎週の切り替えは、翌月から自由です。</li></ul></div>
-</details>
 <details class="mi" id="m-talk" name="menu">
 <summary><span class="nm">お話し相手</span><span class="pr">2,500円</span><span class="sm">1回ずつのご依頼・1時間</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
 <div class="bd"><p class="for">ときどき、話し相手がほしい方に</p><ul><li>昔の話や今日のできごとを、ゆっくりお聞きします。</li><li>ご家族への写真のご報告は、見守りプランとお試しでお付けしています。</li></ul></div>
@@ -223,6 +221,18 @@ a.price:hover{transform:translateY(-2px)}
 <details class="mi" id="m-help" name="menu">
 <summary><span class="nm">お手伝い＋お話し相手</span><span class="pr">2,800円</span><span class="sm">1回ずつのご依頼・1時間</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
 <div class="bd"><p class="for">ちょっとした用事を頼みたい方に</p><ul><li>荷物運び、庭の草取り、買い物の付き添いなどのお手伝いと、おしゃべりをします。</li><li>お引き受けできないこと：お金・通帳・鍵を預かること、医療行為や介護、高い所の作業・電気工事・刃物や機械を使う作業。</li><li>お手伝いが始まってから、内容を変えたり足したりすることはできません。</li></ul></div>
+</details>
+<details class="mi" id="m-plan2" name="menu">
+<summary><span class="nm">見守りプラン 月2回</span><span class="pr">月6,000円</span><span class="sm">各1時間。最初の月は4,000円</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
+<div class="bd"><p class="for">月に何回か、ご様子を見てほしい方に</p><ul><li>毎回「お手伝い＋お話し相手」の1時間です。</li><li>訪問のたびに、写真とひとことをご家族のLINEにお送りします。</li><li>予定が合えば、なるべく前回と同じ担い手が伺います。</li><li>12時間前までにご連絡いただければ、同じ月の別の日に振り替えます。</li><li>縛りはありません。入院などのときは、最大2か月まで料金なしでお休みできます。</li><li>6か月分をまとめてお支払いいただくと、振り返り動画つきでおトクな<a href="#m-half">見守り半年プラン</a>になります。</li></ul></div>
+</details>
+<details class="mi rec" id="m-plan4" name="menu">
+<summary><span class="nm"><span class="badge">おすすめ</span>見守りプラン 毎週</span><span class="pr">月10,000円</span><span class="sm">月4回まで・各1時間。<b><span class="nw">1回2,500円で、</span><span class="nw">毎週会える</span></b>。<span class="nw">最初の月は8,000円</span></span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
+<div class="bd"><p class="for">毎週、顔を見に行ってほしい方に</p><ul><li>「月2回」の内容がすべてつきます。1回あたりは2,500円です。</li><li>月末に、その月の写真や短い動画をつなげた<strong>振り返り動画</strong>を、ご家族のLINEにお届けします。</li><li>5週目がある月は、その週はお休みです。</li><li>月2回と毎週の切り替えは、翌月から自由です。</li></ul></div>
+</details>
+<details class="mi gift" id="m-half" name="menu">
+<summary><span class="nm"><span class="badge g">贈りものにも</span>見守り半年プラン</span><span class="pr">30,000円</span><span class="sm">月2回×6か月（12回）・各1時間。<b><span class="nw">1回2,500円</span>・<span class="nw">振り返り動画つき</span></b></span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
+<div class="bd"><p class="for">半年まとめてお任せいただきたい方、親御さんへの贈りものに</p><ul><li>「月2回」と同じ内容（お手伝い＋お話し相手の1時間、毎回の写真のご報告）で、6か月のあいだに12回お伺いします。</li><li>月末に、その月の写真や短い動画をつなげた<strong>振り返り動画</strong>を、ご家族のLINEにお届けします。</li><li>6か月分の30,000円を、はじめにまとめてお支払いいただきます。月2回を毎月払いで6か月続けるより、4,000円おトクです。</li><li>お申し込みは、お試しの1回のあとに、ご家族からLINEでお願いします。</li><li>伺えなかった回は、6か月のうちなら次の月にまわせます。入院などのときは、期間を最大2か月のばせます。</li><li>途中でやめるときは、使った回を1回3,000円（毎月払いの月2回と同じ）で数え直し、残りをお返しします。たとえば4回でやめたときは、18,000円をお返しします。施設へのご入所など、やむを得ないときは、使わなかった回数×2,500円をお返しします。</li></ul></div>
 </details>
 </div>
 <p class="note">お支払いは前払い（カード・PayPay・現金。現金のときは200円を加えます）。料金はどなたも同じです。どのメニューも、時間をのばすときは30分1,500円、1時間2,300円〜。伺う時間まで12時間を切ってからのお申し込みは、お急ぎ料金500円を加えます。キャンセルの決まりは<a href="/tokushoho.html">特定商取引法に基づく表記</a>と<a href="/guide.pdf">ご利用ガイド</a>にあります。</p>
@@ -235,7 +245,7 @@ a.price:hover{transform:translateY(-2px)}
 <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>伺うのは、身分証と顔写真で登録し、研修に合格した人だけです。</li>
 <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>お金・通帳・鍵には触れません。介護はいたしません。</li>
 <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>写真や動画はご家族のLINEにだけお送りします。SNSには載せません。</li>
-<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>縛りはなく、いつでもやめられます。入院のときは料金なしでお休みできます。</li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>毎月払いのプランに縛りはなく、いつでもやめられます。入院のときは料金なしでお休みできます。</li>
 <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>受付を始めるまでに、事業用の保険に加入します。</li>
 </ul>
 </section>
@@ -248,7 +258,8 @@ a.price:hover{transform:translateY(-2px)}
 <details><summary>親はスマホを持っていません。</summary><p>大丈夫です。お申し込みもご報告も、ご家族のLINEでやり取りします。</p></details>
 <details><summary>遠くに住んでいても頼めますか。</summary><p>ご家族はどこからでもお申し込みいただけます。伺う先は、まずは堺市北区からです。</p></details>
 <details><summary>写真や動画は誰が見ますか。</summary><p>ご家族のLINEにだけお送りします。SNSには載せません。</p></details>
-<details><summary>途中でやめられますか。</summary><p>はい、いつでもやめられます。入院のときは、料金なしでお休みもできます。</p></details>
+<details><summary>途中でやめられますか。</summary><p>はい。毎月払いのプランは、いつでもやめられます。半年プランは、使った回を1回3,000円で数え直して、残りをお返しします。入院のときは、毎月払いなら料金なしでお休み、半年プランなら期間を最大2か月のばせます。</p></details>
+<details><summary>親へのプレゼントにできますか。</summary><p>はい。見守り半年プランは、ご家族からの贈りものとしてお申し込みいただけます。まずはお試しの1回で、親御さんとの相性を見てからお申し込みください。</p></details>
 <details><summary>キャンセルするとお金はかかりますか。</summary><p>12時間前までのご連絡なら無料です。それより後は料金の一部がかかります。くわしくはご利用ガイドをご覧ください。</p></details>
 </div>
 </section>
