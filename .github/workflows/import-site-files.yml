@@ -14,8 +14,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download site files from Google Drive
         run: |
-          curl -fsSL -o /tmp/site.zip "https://drive.usercontent.google.com/download?id=1IthiBQQhinsj7eHs3pGalJ1VPyGlNdYJ&export=download&confirm=t"
-          echo "e61e95f69b12f66b54c816aba50bcebaac6f358cf11440ebbe10177eb71c761e  /tmp/site.zip" | sha256sum -c -
+          curl -fsSL -o /tmp/site.zip "https://drive.usercontent.google.com/download?id=1c0HiB_LoSoT75CEQQ9DlwpPynJcG9jan&export=download&confirm=t"
+          echo "284015f9134e856b8a7e5350453c687523b7e135f66a55d87e9413caf1715010  /tmp/site.zip" | sha256sum -c -
           unzip -o /tmp/site.zip -d .
           ls -la
       - name: Commit files
@@ -23,7 +23,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "運営者紹介から通信制高校の記載を外す" || echo "no changes"
+          git commit -m "見守りプランに「いつもチェック」とあやしい電話・郵便物の確認を追加" || echo "no changes"
           git push
       - name: Rebuild GitHub Pages
         env:
