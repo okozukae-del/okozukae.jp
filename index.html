@@ -133,6 +133,15 @@ a.price:hover{transform:translateY(-2px)}
 .mi.gift .sm b{color:var(--green)}
 @media (max-width:720px){.me{grid-template-columns:1fr;padding:18px}.me img,.me .ph{max-width:340px}}
 @media (max-width:560px){body{font-size:16px}.btn{width:100%}.contact{padding:20px}}
+.btn-line{gap:10px;background:#00A43F;color:#fff;font-size:19px}.btn-line:hover{background:#008F36;color:#fff}
+.btn-line svg{flex:none}
+.qr .btn-line{margin-top:10px;min-height:52px;padding:0 22px}
+.price-sub{margin:28px 0 2px;font-size:20px}
+.mlist.other .mi .nm{font-size:16px}.mlist.other .mi .pr{font-size:17px}
+.pay{margin:18px 0 0;display:grid;grid-template-columns:auto 1fr;gap:8px 18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;font-size:15px;line-height:1.7}
+.pay dt{font-weight:700;white-space:nowrap}
+.pay dd{margin:0;color:var(--ink2)}
+@media (max-width:560px){.qr{width:100%}.qr img{display:none}.qr .btn-line{margin-top:0}.pay{grid-template-columns:1fr;gap:0}.pay dd{margin-bottom:10px}.pay dd:last-child{margin-bottom:0}}
 </style>
 </head>
 <body>
@@ -147,7 +156,7 @@ a.price:hover{transform:translateY(-2px)}
 <a class="price" href="#m-plan2"><p>見守りプラン<span class="more">くわしく ›</span></p><small>月</small><strong>6,000</strong><small>円</small><em>から</em></a>
 </div>
 <div class="host"><img src="asaka_icon2.jpg" alt="運営者の浅香宏明" width="76" height="76"><p>堺市北区の18歳、<b>浅香 宏明</b>が、ひとりで始めたサービスです。<br>はじめのうちは、私が自分でお伺いします。</p></div>
-<div class="cta"><a class="btn btn-main" href="https://line.me/R/ti/p/@552tcwxn">LINEで相談する</a><a class="btn btn-sub" href="#docs">説明書を読む</a></div>
+<div class="cta"><a class="btn btn-line" href="https://line.me/R/ti/p/@552tcwxn"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.2 7.9l-.5 2.4c-.1.6.5 1 1 .7 3.2-1.8 7.1-4.6 9.1-7.4.9-1.2 1.2-2.4 1.2-3.6C21 6.6 17.5 3 12 3z"/></svg>LINEで相談する</a><a class="btn btn-sub" href="#docs">説明書を読む</a></div>
 <p class="note">12月中に受付を始める予定です。年末のご帰省の前に、お早めにご相談ください。</p>
 </div>
 </div>
@@ -192,7 +201,7 @@ a.price:hover{transform:translateY(-2px)}
 <li><b>年齢</b>18歳</li>
 <li><b>活動</b>S-Cubeの起業家輩出プログラム（SIP）に参加（2026年12月〜）</li>
 <li><b>これから</b>まずは堺市北区で。3年かけて堺市全体へ広げます</li>
-<li><b>連絡先</b>LINE @552tcwxn ／ <span class="nw">080-8723-0077</span></li>
+<li><b>連絡先</b><span>LINE @552tcwxn ／ <span class="nw">080-8723-0077</span></span></li>
 </ul>
 </div>
 </div>
@@ -216,14 +225,6 @@ a.price:hover{transform:translateY(-2px)}
 <summary><span class="nm">お試し</span><span class="pr">1,600円</span><span class="sm">はじめての1回・1時間。写真のご報告つき</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
 <div class="bd"><p class="for">はじめて頼むのが不安な方に</p><ul><li>「お話し相手」か「お手伝い＋お話し相手」を、はじめて使うときに1回だけ、この料金でお試しいただけます。</li><li>はじめのうちは、運営者の浅香がお伺いします。</li><li>終わったら、写真とひとことで、ご家族のLINEにご様子をお知らせします。</li><li>合わなければ、それで終わりです。続けるかどうかは、あとで決めていただけます。</li></ul></div>
 </details>
-<details class="mi" id="m-talk" name="menu">
-<summary><span class="nm">お話し相手</span><span class="pr">2,500円</span><span class="sm">1回ずつのご依頼・1時間</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
-<div class="bd"><p class="for">ときどき、話し相手がほしい方に</p><ul><li>昔の話や今日のできごとを、ゆっくりお聞きします。</li><li>ご家族への写真のご報告は、見守りプランとお試しでお付けしています。</li></ul></div>
-</details>
-<details class="mi" id="m-help" name="menu">
-<summary><span class="nm">お手伝い＋お話し相手</span><span class="pr">2,800円</span><span class="sm">1回ずつのご依頼・1時間</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
-<div class="bd"><p class="for">ちょっとした用事を頼みたい方に</p><ul><li>荷物運び、庭の草取り、買い物の付き添いなどのお手伝いと、おしゃべりをします。</li><li>お引き受けできないこと：お金・通帳・鍵を預かること、医療行為や介護、高い所の作業・電気工事・刃物や機械を使う作業。</li><li>お手伝いが始まってから、内容を変えたり足したりすることはできません。</li></ul></div>
-</details>
 <details class="mi" id="m-plan2" name="menu">
 <summary><span class="nm">見守りプラン 月2回</span><span class="pr">月6,000円</span><span class="sm">各1時間。最初の月は4,000円</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
 <div class="bd"><p class="for">月に何回か、ご様子を見てほしい方に</p><ul><li>毎回「お手伝い＋お話し相手」の1時間です。</li><li>訪問のたびに、写真とひとことをご家族のLINEにお送りします。</li><li>毎回「いつもチェック」をします。食事・冷蔵庫・郵便物・部屋の温度・表情と会話の様子を見て、いつもと違えば、その日のうちにご家族へお知らせします。</li><li>あやしい電話・はがき・郵便物がないか一緒に確認し、気になるものはご家族にお伝えします。</li><li>予定が合えば、なるべく前回と同じ担い手が伺います。</li><li>12時間前までにご連絡いただければ、同じ月の別の日に振り替えます。</li><li>縛りはありません。入院などのときは、最大2か月まで料金なしでお休みできます。</li><li>6か月分をまとめてお支払いいただくと、振り返り動画つきでおトクな<a href="#m-half">見守り半年プラン</a>になります。</li></ul></div>
@@ -232,12 +233,29 @@ a.price:hover{transform:translateY(-2px)}
 <summary><span class="nm"><span class="badge">おすすめ</span>見守りプラン 毎週</span><span class="pr">月11,000円</span><span class="sm">月4回まで・各1時間。<b><span class="nw">1回2,750円で、</span><span class="nw">毎週会える</span></b>。<span class="nw">最初の月は8,000円</span></span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
 <div class="bd"><p class="for">毎週、顔を見に行ってほしい方に</p><ul><li>「月2回」の内容がすべてつきます。1回あたりは2,750円です。</li><li>月末に、その月の写真や短い動画をつなげた<strong>振り返り動画</strong>を、ご家族のLINEにお届けします。</li><li>5週目がある月は、その週はお休みです。</li><li>月2回と毎週の切り替えは、翌月から自由です。</li></ul></div>
 </details>
+</div>
+<h3 class="price-sub">ほかのメニュー</h3>
+<p class="note" style="margin:0 0 10px">1回ずつのご依頼と、半年まとめ払いのプランです。</p>
+<div class="mlist other">
+<details class="mi" id="m-talk" name="menu">
+<summary><span class="nm">お話し相手</span><span class="pr">2,500円</span><span class="sm">1回ずつのご依頼・1時間</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
+<div class="bd"><p class="for">ときどき、話し相手がほしい方に</p><ul><li>昔の話や今日のできごとを、ゆっくりお聞きします。</li><li>ご家族への写真のご報告は、見守りプランとお試しでお付けしています。</li></ul></div>
+</details>
+<details class="mi" id="m-help" name="menu">
+<summary><span class="nm">お手伝い＋お話し相手</span><span class="pr">2,800円</span><span class="sm">1回ずつのご依頼・1時間</span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
+<div class="bd"><p class="for">ちょっとした用事を頼みたい方に</p><ul><li>荷物運び、庭の草取り、買い物の付き添いなどのお手伝いと、おしゃべりをします。</li><li>お引き受けできないこと：お金・通帳・鍵を預かること、医療行為や介護、高い所の作業・電気工事・刃物や機械を使う作業。</li><li>お手伝いが始まってから、内容を変えたり足したりすることはできません。</li></ul></div>
+</details>
 <details class="mi gift" id="m-half" name="menu">
 <summary><span class="nm"><span class="badge g">贈りものにも</span>見守り半年プラン</span><span class="pr">33,000円</span><span class="sm">月2回×6か月（12回）・各1時間。<b><span class="nw">1回2,750円</span>・<span class="nw">振り返り動画つき</span></b></span><span class="tg"><span class="o">くわしく</span><span class="c">とじる</span></span></summary>
 <div class="bd"><p class="for">半年まとめてお任せいただきたい方、親御さんへの贈りものに</p><ul><li>「月2回」と同じ内容（お手伝い＋お話し相手の1時間、毎回の写真のご報告）で、6か月のあいだに12回お伺いします。</li><li>月末に、その月の写真や短い動画をつなげた<strong>振り返り動画</strong>を、ご家族のLINEにお届けします。</li><li>6か月分の33,000円を、はじめにまとめてお支払いいただきます。1回あたり2,750円で、月2回を毎月払いで6か月続けるよりおトクです。</li><li>お申し込みは、お試しの1回のあとに、ご家族からLINEでお願いします。</li><li>伺えなかった回は、6か月のうちなら次の月にまわせます。入院などのときは、期間を最大2か月のばせます。</li><li>途中でやめるときは、使った回を1回3,000円（毎月払いの月2回と同じ）で数え直し、残りをお返しします。たとえば4回でやめたときは、21,000円をお返しします。施設へのご入所など、やむを得ないときは、使わなかった回数×2,750円をお返しします。</li></ul></div>
 </details>
 </div>
-<p class="note">お支払いは前払い（カード・PayPay・現金。現金のときは200円を加えます）。料金はどなたも同じです。どのメニューも、時間をのばすときは30分1,500円、1時間2,300円〜。伺う時間まで12時間を切ってからのお申し込みは、お急ぎ料金500円を加えます。キャンセルの決まりは<a href="/tokushoho.html">特定商取引法に基づく表記</a>と<a href="/guide.pdf">ご利用ガイド</a>にあります。</p>
+<dl class="pay">
+<dt>お支払い</dt><dd>前払い（カード・PayPay・現金。現金のときは200円を加えます）。料金はどなたも同じです。</dd>
+<dt>時間の延長</dt><dd>どのメニューも、30分1,500円、1時間2,300円〜。</dd>
+<dt>お急ぎ料金</dt><dd>伺う時間まで12時間を切ってからのお申し込みは、500円を加えます。</dd>
+<dt>キャンセル</dt><dd>決まりは<a href="/tokushoho.html">特定商取引法に基づく表記</a>と<a href="/guide.pdf">ご利用ガイド</a>にあります。</dd>
+</dl>
 </section>
 
 <section aria-labelledby="h-safe">
@@ -287,7 +305,7 @@ a.price:hover{transform:translateY(-2px)}
 <dt>Instagram</dt><dd><a href="https://www.instagram.com/okozukae.0614/">@okozukae.0614</a></dd>
 <dt>対象地域</dt><dd>大阪府（まずは堺市北区から。ほかの地域はLINEでご案内します）</dd>
 </dl>
-<div class="qr"><img src="/line-qr.png" alt="okozukae公式LINEの友だち追加用QRコード" width="150" height="150"><span>LINEで友だち追加</span></div>
+<div class="qr"><img src="/line-qr.png" alt="okozukae公式LINEの友だち追加用QRコード" width="150" height="150"><a class="btn btn-line" href="https://line.me/R/ti/p/@552tcwxn"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.2 7.9l-.5 2.4c-.1.6.5 1 1 .7 3.2-1.8 7.1-4.6 9.1-7.4.9-1.2 1.2-2.4 1.2-3.6C21 6.6 17.5 3 12 3z"/></svg>LINEで友だち追加</a></div>
 </div>
 <p class="note">急病や事故のときは、119番にお電話ください。</p>
 </section>
