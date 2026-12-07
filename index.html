@@ -104,8 +104,12 @@ footer p{margin:0 0 4px}
 .info th{width:8em;background:var(--band);font-size:14px;white-space:nowrap}
 .legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 8px}
 html{scroll-behavior:smooth}
-a.price{display:block;text-decoration:none;color:inherit;transition:transform .15s}
-a.price:hover{transform:translateY(-2px)}
+a.price{display:block;text-decoration:none;color:inherit;transition:transform .18s ease,box-shadow .18s ease}
+.btn,.doc{transition:transform .15s ease,box-shadow .15s ease,background-color .15s,border-color .15s,color .15s}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+a.price:hover{transform:scale(1.04);box-shadow:0 10px 24px rgba(194,81,15,.18)}
+.btn:hover,.doc:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(43,42,39,.14)}
+}
 .more{display:inline-block;margin-left:6px;font-size:13px;font-weight:700;color:var(--green);white-space:nowrap}
 .mlist{display:grid;gap:10px}
 .mi{background:var(--card);border:1px solid var(--line);border-radius:18px;scroll-margin-top:16px;transition:box-shadow .2s}
