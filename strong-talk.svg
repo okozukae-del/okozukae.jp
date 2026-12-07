@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="お年寄りの話を、若い人がうなずきながら聞いているイラスト">
+  <rect width="400" height="280" rx="24" fill="#fdeedd"/>
+  <!-- 窓と時計 -->
+  <rect x="148" y="26" width="104" height="72" rx="10" fill="#fff7ee" stroke="#f0d9bf" stroke-width="3"/>
+  <path d="M200 26v72M148 62h104" stroke="#f0d9bf" stroke-width="3"/>
+  <circle cx="352" cy="44" r="24" fill="#fff" stroke="#f0d9bf" stroke-width="3"/>
+  <circle cx="352" cy="44" r="16" fill="none" stroke="#c2510f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M352 44V34M352 44l7 4" stroke="#2b2a27" stroke-width="3" stroke-linecap="round"/>
+  <!-- 話している人の吹き出し（大） -->
+  <path d="M22 40h112a14 14 0 0 1 14 14v40a14 14 0 0 1-14 14H74l-18 16 2-16H22a14 14 0 0 1-14-14V54a14 14 0 0 1 14-14z" fill="#fff" stroke="#e8cfb2" stroke-width="2.5"/>
+  <path d="M28 62h86M28 76h96M28 90h60" stroke="#2f6f4f" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+  <!-- 聞いている人の吹き出し（小） -->
+  <path d="M286 106h68a12 12 0 0 1 12 12v18a12 12 0 0 1-12 12h-28l4 14-18-14h-26a12 12 0 0 1-12-12v-18a12 12 0 0 1 12-12z" fill="#fff" stroke="#e8cfb2" stroke-width="2.5"/>
+  <circle cx="304" cy="127" r="4.5" fill="#c2510f"/>
+  <circle cx="320" cy="127" r="4.5" fill="#c2510f"/>
+  <circle cx="336" cy="127" r="4.5" fill="#c2510f"/>
+  <!-- お年寄り（左） -->
+  <path d="M42 280c0-46 30-74 70-74s70 28 70 74z" fill="#2f6f4f"/>
+  <path d="M96 206l16 26 16-26" fill="#fdeedd"/>
+  <circle cx="112" cy="168" r="36" fill="#f3d3b6"/>
+  <path d="M76 166c0-26 16-40 36-40s36 14 36 40c-8-12-20-18-36-18s-28 6-36 18z" fill="#d9d4cb"/>
+  <circle cx="99" cy="172" r="9" fill="none" stroke="#5e5a52" stroke-width="2.5"/>
+  <circle cx="125" cy="172" r="9" fill="none" stroke="#5e5a52" stroke-width="2.5"/>
+  <path d="M108 172h8" stroke="#5e5a52" stroke-width="2.5"/>
+  <circle cx="99" cy="172" r="2.4" fill="#2b2a27"/>
+  <circle cx="125" cy="172" r="2.4" fill="#2b2a27"/>
+  <path d="M102 190q10 9 20 0" fill="none" stroke="#a5523a" stroke-width="3" stroke-linecap="round"/>
+  <!-- 若い人（右） -->
+  <path d="M218 280c0-44 28-70 66-70s66 26 66 70z" fill="#c2510f"/>
+  <circle cx="284" cy="178" r="32" fill="#f1cdaa"/>
+  <path d="M252 176c-2-24 12-38 32-38s34 12 32 38c-6-10-12-14-18-16-8 6-24 8-46 16z" fill="#3a2f2a"/>
+  <path d="M270 182q4-4 8 0M292 182q4-4 8 0" fill="none" stroke="#2b2a27" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M276 196q8 7 16 0" fill="none" stroke="#a5523a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M240 158q-6-8-2-16M232 166q-10-6-10-16" fill="none" stroke="#c2510f" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <!-- 机と湯のみ -->
+  <rect x="150" y="238" width="100" height="42" rx="8" fill="#e6c9a8"/>
+  <path d="M170 226h20v10a10 10 0 0 1-20 0z" fill="#fff" stroke="#d8b893" stroke-width="2"/>
+  <path d="M210 226h20v10a10 10 0 0 1-20 0z" fill="#fff" stroke="#d8b893" stroke-width="2"/>
+  <path d="M176 218q-4-6 0-12M220 218q-4-6 0-12" fill="none" stroke="#c9b39a" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

@@ -146,7 +146,10 @@ a.price:hover{transform:translateY(-2px)}
 .st{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 24px}
 .st .no{display:inline-block;margin:0 0 8px;padding:2px 12px;border-radius:999px;background:var(--green);color:#fff;font-size:14px;font-weight:700}
 .st h3{font-size:clamp(21px,4.2vw,26px);margin-bottom:8px}
-.st>p{margin:0;color:var(--ink2)}
+.st-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:24px;align-items:center}
+.st-top p:not(.no){margin:0;color:var(--ink2)}
+.st-img{display:block;width:100%;height:auto;border-radius:18px}
+@media (max-width:720px){.st-top{grid-template-columns:1fr;gap:14px}.st-img{order:-1;max-width:420px}}
 .ev{margin:16px 0 0;background:var(--tint);border-radius:16px;padding:16px 18px}
 .ev .evh{margin:0 0 6px;font-size:15px;font-weight:700;color:var(--green)}
 .ev ul{margin:0;padding-left:1.2em;font-size:16px}
@@ -206,9 +209,14 @@ a.price:hover{transform:translateY(-2px)}
 <h2 id="h-strong">okozukaeの強み</h2>
 <div class="strong">
 <article class="st">
+<div class="st-top">
+<div>
 <p class="no">強み1</p>
 <h3><span class="nb">1時間のおしゃべりが、</span><span class="nb">いちばんの中身です</span></h3>
 <p>用事のついでの立ち話ではありません。親御さんのお話を1時間ゆっくりうかがうことが、okozukaeのいちばん大切な仕事です。</p>
+</div>
+<img class="st-img" src="/strong-talk.svg" alt="お年寄りの話を、若い人がうなずきながら聞いているイラスト" width="400" height="280">
+</div>
 <div class="ev">
 <p class="evh">研究でわかっていること</p>
 <ul>
@@ -228,9 +236,14 @@ a.price:hover{transform:translateY(-2px)}
 <p class="evn">※どの研究も、話すことで認知症が防げると決まったわけではありません。okozukaeは、医療や予防の効果をお約束するものではありません。</p>
 </article>
 <article class="st">
+<div class="st-top">
+<div>
 <p class="no">強み2</p>
 <h3><span class="nb">地域の若い人が、</span><span class="nb">孫のように通います</span></h3>
 <p>伺うのは、自転車で行ける近所に住む若い人です。はじめのうちは、運営の浅香が自分で伺います。</p>
+</div>
+<img class="st-img" src="/strong-near.svg" alt="近所の家から自転車で通い、毎週訪ねていることを表すイラスト" width="400" height="280">
+</div>
 <ul class="checks">
 <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span>都合が合えば、できるだけ同じ人が伺います。回を重ねるほど顔なじみになり、前回の話の続きから始められます。</span></li>
 <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span>見守りプランは月2回か毎週。会う回数が多いから、「よく来てくれる近所の子」として、関係が少しずつ育っていきます。</span></li>
