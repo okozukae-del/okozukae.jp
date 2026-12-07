@@ -142,6 +142,25 @@ a.price:hover{transform:translateY(-2px)}
 .pay dt{font-weight:700;white-space:nowrap}
 .pay dd{margin:0;color:var(--ink2)}
 @media (max-width:560px){.qr{width:100%}.qr img{display:none}.qr .btn-line{margin-top:0}.pay{grid-template-columns:1fr;gap:0}.pay dd{margin-bottom:10px}.pay dd:last-child{margin-bottom:0}}
+.strong{display:grid;gap:16px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 24px}
+.st .no{display:inline-block;margin:0 0 8px;padding:2px 12px;border-radius:999px;background:var(--green);color:#fff;font-size:14px;font-weight:700}
+.st h3{font-size:clamp(21px,4.2vw,26px);margin-bottom:8px}
+.st>p{margin:0;color:var(--ink2)}
+.ev{margin:16px 0 0;background:var(--tint);border-radius:16px;padding:16px 18px}
+.ev .evh{margin:0 0 6px;font-size:15px;font-weight:700;color:var(--green)}
+.ev ul{margin:0;padding-left:1.2em;font-size:16px}
+.ev li{margin:0 0 10px}
+.ev b{color:var(--orange)}
+.ev .src{display:block;font-size:13px;color:var(--muted)}
+.ev .evk{margin:4px 0 0;font-weight:700;color:var(--head)}
+.evd{margin:12px 0 0;font-size:15px}
+.evd summary{cursor:pointer;font-weight:700;color:var(--green)}
+.evd ol{margin:8px 0 0;padding-left:1.4em;color:var(--ink2)}
+.evd li{margin:0 0 8px}
+.evn{margin:10px 0 0;font-size:13px;color:var(--muted)}
+.st .checks{margin:14px 0 0}
+@media (max-width:560px){.st{padding:18px}.ev{padding:14px}}
 </style>
 </head>
 <body>
@@ -180,6 +199,43 @@ a.price:hover{transform:translateY(-2px)}
 <div class="card"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg>ちょっとした用事</h3><p>荷物運びや庭の草取り、買い物の付き添いなど、身の回りのお手伝いをします。</p></div>
 <div class="card"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>ご家族へのご報告</h3><p>見守りプランでは、訪問のたびに写真とひとことをLINEでお届けします。半年プランと毎週のプランには、月末に1か月を振り返る短い動画もつきます。</p></div>
 <div class="card"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2.2 2.2 0 0 0 4 0"/></svg>「いつもと違う」に気づく</h3><p>見守りプランでは、毎回「いつもチェック」をします。食事・冷蔵庫・郵便物・部屋の温度・表情を見て、いつもと違えば、その日のうちにご家族へお知らせします。あやしい電話やはがきがないかも、一緒に確認します。</p></div>
+</div>
+</section>
+
+<section aria-labelledby="h-strong">
+<h2 id="h-strong">okozukaeの強み</h2>
+<div class="strong">
+<article class="st">
+<p class="no">強み1</p>
+<h3><span class="nb">1時間のおしゃべりが、</span><span class="nb">いちばんの中身です</span></h3>
+<p>用事のついでの立ち話ではありません。親御さんのお話を1時間ゆっくりうかがうことが、okozukaeのいちばん大切な仕事です。</p>
+<div class="ev">
+<p class="evh">研究でわかっていること</p>
+<ul>
+<li>国内の高齢者約1万2千人を10年追った研究では、一緒に暮らす人以外との交流が<b>月1回未満</b>の人は、毎日のように交流している人に比べて、認知症になりやすい傾向がありました（約1.45倍）。交流が<b>週1回以上</b>ある人では、はっきりした差は見られませんでした。<span class="src">日本公衆衛生雑誌（2015年）</span></li>
+<li>相手を知ろうとする、なごやかな会話を10分したあとは、考えを切り替えたり段取りを立てたりする力のテストで、成績が上がりました。競い合うような会話では、上がりませんでした。<span class="src">米ミシガン大学ほか（2010年・大学生192人の実験）</span></li>
+</ul>
+<p class="evk">だからokozukaeの担い手は「聞き役」です。言い負かしたり、問い詰めたりはしません。毎週プランなら、週に1回、一緒に暮らす人以外と話す機会がつくれます。</p>
+</div>
+<details class="evd"><summary>くわしい根拠と出典</summary>
+<ol>
+<li><b>交流の回数と認知症（国内）</b>：斉藤雅茂ほか「健康指標との関連からみた高齢者の社会的孤立基準の検討」日本公衆衛生雑誌、2015年。愛知県の高齢者12,085人を約10年追跡しました。暮らしを観察した研究なので、交流が少ないことが原因だとまでは言えません。<a href="https://www.jstage.jst.go.jp/article/jph/62/3/62_14-071/_article/-char/ja/" target="_blank" rel="noopener">論文を見る</a></li>
+<li><b>会話の種類と頭の働き</b>：米ミシガン大学ほか、2010年。大学生192人の実験で、高齢者を対象にしたものではありません。上がったのは段取りや切り替えの力（実行機能）だけで、処理の速さや知識は変わりませんでした。<a href="https://www.sciencedaily.com/releases/2010/10/101028113817.htm" target="_blank" rel="noopener">記事を見る（英語）</a></li>
+<li><b>認知症の、変えられるリスク要因</b>：英医学誌ランセットの委員会、2024年。高齢期の社会的孤立は、変えられる14のリスク要因のひとつに挙げられ、認知症全体の約5%にあたるとされています。ただし、集団全体での推計です。<a href="https://www.eurekalert.org/news-releases/1052982" target="_blank" rel="noopener">発表を見る（英語）</a></li>
+<li><b>自分の話をすること</b>：米ハーバード大学、2012年。自分のことを話すとき、脳の中の「ごほうび」に関わる部分が働くことが、脳の血流の測定でわかりました。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3361411/" target="_blank" rel="noopener">論文を見る（英語）</a></li>
+</ol>
+</details>
+<p class="evn">※どの研究も、話すことで認知症が防げると決まったわけではありません。okozukaeは、医療や予防の効果をお約束するものではありません。</p>
+</article>
+<article class="st">
+<p class="no">強み2</p>
+<h3><span class="nb">地域の若い人が、</span><span class="nb">孫のように通います</span></h3>
+<p>伺うのは、自転車で行ける近所に住む若い人です。はじめのうちは、運営の浅香が自分で伺います。</p>
+<ul class="checks">
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span>都合が合えば、できるだけ同じ人が伺います。回を重ねるほど顔なじみになり、前回の話の続きから始められます。</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span>見守りプランは月2回か毎週。会う回数が多いから、「よく来てくれる近所の子」として、関係が少しずつ育っていきます。</span></li>
+</ul>
+</article>
 </div>
 </section>
 
