@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>訪問のご予約｜としつなぎ（歳つなぎ）</title>
+<meta name="description" content="としつなぎの訪問を予約するページです。日にちと時間を選んで申し込めます。お電話で確かめてから、日にちが決まります。">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Zen+Maru+Gothic:wght@700&display=swap">
+<style>
+:root{--bg:#fffaf3;--band:#fdeedd;--card:#ffffff;--line:#f0e0cc;--ink:#2b2a27;--ink2:#4a463f;--muted:#5e5a52;--head:#1f2a24;--green:#2f6f4f;--green2:#1f4f37;--orange:#c2510f}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'BIZ UDPGothic','Hiragino Sans','Noto Sans JP',sans-serif;font-size:16px;line-height:1.85;font-feature-settings:'palt' 1}
+a{color:var(--green)}a:hover{color:var(--green2)}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header{background:var(--band);padding:18px 0}
+.mark{display:inline-flex;align-items:baseline;gap:10px;text-decoration:none}
+.mark b{font-family:'Zen Maru Gothic',sans-serif;font-size:28px;color:var(--green)}.mark span{font-size:14px;font-weight:700;color:var(--muted)}.mark b i{font-style:normal}.mark b .k1{margin-right:-.24em}.mark b .k2{margin-right:-.08em}.mark b .k3{margin-right:-.08em}.mark b .k4{margin-right:-.15em}
+h1,h2{font-family:'Zen Maru Gothic','BIZ UDPGothic',sans-serif;color:var(--head);line-height:1.4}
+h1{font-size:clamp(26px,5vw,34px);margin:32px 0 6px}
+.date{margin:0 0 24px;color:var(--muted);font-size:14px}
+h2{font-size:22px;margin:36px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--green)}
+main p{margin:0 0 10px}
+main ol,main ul{margin:0 0 14px;padding-left:1.6em}main li p{margin:0 0 4px}
+table{width:100%;border-collapse:collapse;background:var(--card);margin:6px 0 16px;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:var(--band);font-size:14px}
+.kv th{width:11em}
+td:first-child{min-width:6em}
+.box{overflow-x:auto}
+.back{display:inline-block;margin:28px 0 0}
+footer{margin-top:40px;padding:22px 0 30px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer p{margin:0 0 4px}.legal{display:flex;flex-wrap:wrap;gap:6px 18px}
+
+.lead{font-size:17px;margin:0 0 14px}
+.rule{list-style:none;margin:0 0 8px;padding:14px 18px;background:#fff7ef;border:2px solid var(--orange);border-radius:16px;display:grid;gap:4px}
+.rule b{color:#9e410c}
+fieldset{border:0;margin:30px 0 0;padding:0;min-width:0}
+legend{font-family:'Zen Maru Gothic','BIZ UDPGothic',sans-serif;font-size:21px;font-weight:700;color:var(--head);padding:0;margin:0 0 10px;display:flex;align-items:center;gap:10px;line-height:1.4}
+legend i{font-style:normal;flex:none;width:34px;height:34px;border-radius:50%;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px}
+.opts{display:grid;gap:8px}
+.opt{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 16px;cursor:pointer;min-height:56px}
+.opt:has(input:checked){border-color:var(--orange);background:#fff7ef}
+.opt:has(input:focus-visible){outline:3px solid var(--orange);outline-offset:2px}
+.opt input{width:22px;height:22px;accent-color:var(--orange);margin:0}
+.opt b{font-size:17px;line-height:1.5}.opt em{font-style:normal;font-weight:700;color:var(--orange);white-space:nowrap}
+.cal{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
+.calh{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px}
+.calh strong{font-size:19px}
+.nav{min-width:52px;height:48px;border-radius:12px;border:2px solid var(--green);background:#fff;color:var(--green);font-weight:700;font-size:15px;line-height:1;font-family:inherit;cursor:pointer;padding:0 12px}
+.nav:disabled{border-color:var(--line);color:#a79f92;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.dow{text-align:center;font-size:14px;font-weight:700;color:var(--muted);padding:4px 0}.dow.s{color:#b3261e}
+.day{height:52px;border:0;border-radius:12px;background:transparent;font-weight:700;font-size:17px;line-height:1.1;font-family:inherit;color:#8d867a;padding:0}
+.day.ok{background:#e6f1ea;color:var(--green2);cursor:pointer}
+@media (hover:hover){.day.ok:not([aria-pressed=true]):hover{background:#cfe5d7}}
+.day.ok[aria-pressed=true]{background:var(--green);color:#fff}
+.day:focus-visible,.time:focus-visible,.nav:focus-visible,button.go:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.key{margin:10px 0 0;font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px}.key span{width:20px;height:20px;border-radius:6px;background:#e6f1ea;border:1px solid #b9d5c4}
+.times{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px;margin:14px 0 0}
+.time{min-height:52px;border-radius:12px;border:2px solid var(--green);background:#fff;color:var(--green2);font-weight:700;font-size:16px;line-height:1.2;font-family:inherit;cursor:pointer}
+.time[aria-pressed=true]{background:var(--green);color:#fff}
+.time:disabled{border-color:var(--line);color:#a79f92;text-decoration:line-through;cursor:default}
+.f{display:block;margin:0 0 16px}
+.f b{display:block;font-size:16px;margin:0 0 4px}.f b small{font-weight:700;font-size:13px;color:#9e410c;margin-left:8px}.f b small.n{color:var(--muted)}
+.f span{display:block;font-size:14px;color:var(--muted);margin:0 0 4px}
+.f input,.f textarea{width:100%;font-weight:400;font-size:17px;line-height:1.6;font-family:inherit;color:var(--ink);background:#fff;border:2px solid #cdbfa9;border-radius:12px;padding:11px 14px}
+.f input:focus,.f textarea:focus{outline:3px solid var(--orange);outline-offset:1px;border-color:var(--orange)}
+.err{margin:10px 0 0;padding:10px 14px;border-radius:12px;background:#fdecea;color:#8c1d18;font-weight:700}
+.err:empty{display:none}
+button.go,a.go{display:flex;align-items:center;justify-content:center;width:100%;max-width:440px;min-height:60px;margin:20px auto 0;border:0;border-radius:999px;background:var(--orange);color:#fff;font-weight:700;font-size:19px;line-height:1.3;font-family:inherit;text-decoration:none;cursor:pointer;padding:0 20px;text-align:center}
+button.go:hover,a.go:hover{background:#9e410c;color:#fff}
+button.go:disabled{background:#8d867a;cursor:default}
+a.go.line{background:#007a30}a.go.line:hover{background:#005f25}
+a.go.sub,button.go.sub{background:#fff;color:var(--green);border:2px solid var(--green)}a.go.sub:hover,button.go.sub:hover{background:#fff;color:var(--green2)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.kv th{width:7.6em}
+.small{font-size:14px;color:var(--muted);margin:12px 0 0}
+#fin h2:focus,#chk h2:focus{outline:none}
+[hidden]{display:none!important}
+@media (max-width:420px){.cal{padding:10px 8px}.grid{gap:3px}.day{height:46px;border-radius:10px}.opt{padding:10px 12px;gap:4px 10px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="mark" href="/"><b><i class="k1">と</i><i class="k2">し</i><i class="k3">つ</i><i class="k4">な</i>ぎ</b><span>歳つなぎ</span></a></div></header>
+<main class="wrap">
+<h1>訪問のご予約</h1>
+<div id="top"><p class="lead">日にちと時間を選んで、お申し込みください。浅香がお電話で確かめてから、日にちが決まります。</p>
+<ul class="rule">
+<li><b>日曜日</b>：前の日の17時まで</li>
+<li><b>月曜日〜土曜日</b>：2週間前まで</li>
+<li><b>時間</b>：9時〜16時（1回1時間）</li>
+<li><b>場所</b>：堺市北区</li>
+</ul></div>
+<noscript><p class="err">このページで予約するには、JavaScriptが必要です。LINE（@552tcwxn）か、お電話（080-8723-0077、10〜18時）でもご予約いただけます。</p></noscript>
+
+<form id="form" novalidate>
+<fieldset><legend><i>1</i>ご希望の内容</legend>
+<div class="opts">
+<label class="opt"><input type="radio" name="menu" value="はじめての1回" data-p="1,600円" checked><b>はじめての1回</b><em>1,600円</em></label>
+<label class="opt"><input type="radio" name="menu" value="お話し相手" data-p="2,000円" data-q="2,500円"><b>お話し相手</b><em>2,000円</em></label>
+<label class="opt"><input type="radio" name="menu" value="お話し相手＋お手伝い" data-p="2,000円" data-q="2,800円"><b>お話し相手＋お手伝い</b><em>2,000円</em></label>
+</div>
+<p class="small">見守りプラン（毎月）は、はじめての1回のあとにご相談ください。</p>
+</fieldset>
+
+<fieldset><legend><i>2</i>日にちと時間</legend>
+<div class="cal">
+<div class="calh"><button type="button" class="nav" id="prev">前の月</button><strong id="mon" aria-live="polite"></strong><button type="button" class="nav" id="next">次の月</button></div>
+<div class="grid" id="grid"></div>
+<p class="key"><span></span>色のついた日が選べます</p>
+<p class="small" id="st" role="status" hidden></p>
+</div>
+<div id="tw" hidden><p style="margin:16px 0 0"><b id="dl"></b>　時間を選んでください</p><div class="times" id="times"></div></div>
+</fieldset>
+
+<fieldset><legend><i>3</i>お申し込みの方</legend>
+<div class="opts" style="margin-bottom:16px">
+<label class="opt"><input type="radio" name="who" value="家族"><b>家族が申し込む（親御さんのお宅へ伺う）</b></label>
+<label class="opt"><input type="radio" name="who" value="本人"><b>自分の家に来てほしい</b></label>
+</div>
+<label class="f"><b>お名前<small>必ず</small></b><input name="name" autocomplete="name" maxlength="40"></label>
+<label class="f"><b>お電話番号<small>必ず</small></b><span>この番号に、浅香（080-8723-0077）からお電話します。</span><input name="tel" type="tel" inputmode="tel" autocomplete="tel" maxlength="20"></label>
+<label class="f"><b>伺う町の名前<small>必ず</small></b><span>例：北花田町。番地は、お電話でうかがいます。</span><input name="town" maxlength="40"></label>
+<label class="f"><b>伝えておきたいこと<small class="n">なくてもよい</small></b><textarea name="memo" rows="3" maxlength="300"></textarea></label>
+<label class="hp" aria-hidden="true">この欄は空けてください<input name="site" tabindex="-1" autocomplete="off"></label>
+</fieldset>
+<p class="err" id="err" role="alert"></p>
+<button class="go" type="submit">内容を確かめる</button>
+</form>
+
+<section id="chk" hidden>
+<h2 tabindex="-1">この内容でよいですか</h2>
+<div class="box"><table class="kv" id="sum"></table></div>
+<p class="err" id="err2" role="alert"></p>
+<div id="send"></div>
+<button class="go sub" type="button" id="back">直す</button>
+<p class="small">お名前とお電話番号は、ご予約の連絡と訪問のためだけに使います（<a href="/privacy.html">プライバシーポリシー</a>）。ご利用の決まりは<a href="/terms.html">利用規約</a>をご覧ください。</p>
+</section>
+
+<section id="fin" hidden>
+<h2 tabindex="-1">お申し込みを受け付けました</h2>
+<p><b>まだ決まりではありません。</b>浅香（080-8723-0077）からお電話して、日にちが決まります。お電話は10時〜18時にかけます。</p>
+<div class="box"><table class="kv" id="sum2"></table></div>
+</section>
+
+<p class="small" style="margin-top:28px">LINE（<a href="https://line.me/R/ti/p/@552tcwxn">@552tcwxn</a>）か、お電話（<a href="tel:08087230077">080-8723-0077</a>、10〜18時）でもご予約いただけます。急病や事故のときは、119番にお電話ください。</p>
+<a class="back" href="/">← としつなぎのトップへ</a>
+</main>
+<footer><div class="wrap"><p class="legal"><a href="/terms.html">利用規約</a><a href="/privacy.html">プライバシーポリシー</a><a href="/tokushoho.html">特定商取引法に基づく表記</a></p><p>としつなぎ（歳つなぎ）　運営：浅香 宏明</p><p>© 2026 としつなぎ</p></div></footer>
+<script>
+(function(){
+'use strict';
+// 予約をカレンダーに入れる受け口（Google Apps Script のURL）。空のあいだは、LINEかメールで送ってもらう
+var API='';
+// 伺えない日（受け口につながらないときに使う控え）
+var CLOSED=['2027-01-10','2027-01-11'];
+var FIRST=9,LAST=15,MAXDAYS=60,WEEKDAY_AHEAD=14,SUN_CUTOFF=17;
+var W=['日','月','火','水','木','金','土'];
+var $=function(id){return document.getElementById(id)};
+var busy={},live=false,sel={d:null,h:null},form=$('form');
+function pad(n){return(n<10?'0':'')+n}
+function jst(){return new Date(Date.now()+9*36e5)}           // 日本時間を UTC の値として扱う
+function key(t){return t.getUTCFullYear()+'-'+pad(t.getUTCMonth()+1)+'-'+pad(t.getUTCDate())}
+function day0(t){return Date.UTC(t.getUTCFullYear(),t.getUTCMonth(),t.getUTCDate())}
+function free(k){var a=busy[k]||[],r=[];for(var h=FIRST;h<=LAST;h++)if(a.indexOf(h)<0)r.push(h);return r}
+function canDay(t){
+  var n=jst(),ahead=Math.round((day0(t)-day0(n))/864e5),k=key(t);
+  if(ahead<1||ahead>MAXDAYS)return false;
+  if(t.getUTCDay()===0){if(ahead===1&&n.getUTCHours()>=SUN_CUTOFF)return false}
+  else if(ahead<WEEKDAY_AHEAD)return false;
+  if(!live&&CLOSED.indexOf(k)>=0)return false;
+  return free(k).length>0;
+}
+var view=(function(){var n=jst();return new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),1))})();
+function firstOpen(){var n=jst();for(var i=1;i<=MAXDAYS;i++){var t=new Date(day0(n)+i*864e5);if(canDay(t))return t}return null}
+function label(k){var t=new Date(k+'T00:00:00Z');return(t.getUTCMonth()+1)+'月'+t.getUTCDate()+'日（'+W[t.getUTCDay()]+'）'}
+function draw(){
+  var y=view.getUTCFullYear(),m=view.getUTCMonth(),g=$('grid'),n=jst();
+  $('mon').textContent=y+'年'+(m+1)+'月';g.textContent='';
+  W.forEach(function(w,i){var e=document.createElement('div');e.className='dow'+(i===0?' s':'');e.textContent=w;g.appendChild(e)});
+  for(var i=0;i<view.getUTCDay();i++)g.appendChild(document.createElement('div'));
+  var last=new Date(Date.UTC(y,m+1,0)).getUTCDate();
+  for(var d=1;d<=last;d++)(function(d){
+    var t=new Date(Date.UTC(y,m,d)),k=key(t),b=document.createElement('button'),ok=canDay(t);
+    b.type='button';b.className='day'+(ok?' ok':'');b.textContent=d;b.disabled=!ok;
+    b.setAttribute('aria-label',label(k)+(ok?'':' 選べません'));
+    b.setAttribute('aria-pressed',String(sel.d===k));
+    if(ok)b.onclick=function(){sel.d=k;sel.h=null;draw();times()};
+    g.appendChild(b);
+  })(d);
+  $('prev').disabled=Date.UTC(y,m,1)<=Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),1);
+  $('next').disabled=Date.UTC(y,m+1,1)>day0(n)+MAXDAYS*864e5;
+}
+function times(){
+  var w=$('times');w.textContent='';$('tw').hidden=!sel.d;if(!sel.d)return;
+  $('dl').textContent=label(sel.d);var f=free(sel.d);
+  for(var h=FIRST;h<=LAST;h++)(function(h){
+    var b=document.createElement('button');b.type='button';b.className='time';b.textContent=h+'時〜'+(h+1)+'時';
+    b.disabled=f.indexOf(h)<0;b.setAttribute('aria-pressed',String(sel.h===h));
+    b.onclick=function(){sel.h=h;times()};w.appendChild(b);
+  })(h);
+}
+$('prev').onclick=function(){view=new Date(Date.UTC(view.getUTCFullYear(),view.getUTCMonth()-1,1));draw()};
+$('next').onclick=function(){view=new Date(Date.UTC(view.getUTCFullYear(),view.getUTCMonth()+1,1));draw()};
+function val(n){var e=form.elements[n];return e&&e.value?String(e.value).trim():''}
+function price(){var e=form.querySelector('input[name=menu]:checked');return sel.d>='2027-07-01'&&e.dataset.q?e.dataset.q:e.dataset.p}
+function data(){return{menu:val('menu'),date:sel.d,hour:sel.h,who:val('who'),name:val('name'),tel:val('tel'),town:val('town'),memo:val('memo'),site:val('site')}}
+function rows(v){return[['内容',v.menu+'（1時間）'],['日にち',label(v.date)+' '+v.hour+'時〜'+(v.hour+1)+'時'],['料金',price()],['お支払い',v.date>='2027-07-01'?'伺う日までに、クレジットカード、PayPay、現金のどれかでお支払いください。現金は200円を加えます。':'伺う日までに、現金でお支払いください。'],['お申し込み',v.who==='家族'?'ご家族':'ご本人'],['お名前',v.name],['お電話番号',v.tel],['伺う町',v.town],['伝えておきたいこと',v.memo||'なし'],['キャンセル','12時間前まで無料。12時間前を切ると10%、6時間前を切ると30%、3時間前を切ると50%、ご連絡なくお留守のときは100%をいただきます。警報が出たときや、急な入院のときは、いただきません。']]}
+function table(id,r){var t=$(id);t.textContent='';r.forEach(function(x){var tr=t.insertRow(),a=document.createElement('th'),b=document.createElement('td');a.textContent=x[0];b.textContent=x[1];tr.appendChild(a);tr.appendChild(b)})}
+function show(id){['form','chk','fin'].forEach(function(x){$(x).hidden=x!==id});$('top').hidden=id!=='form';var h=$(id).querySelector('h2');if(h)h.focus({preventScroll:true});window.scrollTo(0,id==='form'?form.offsetTop-20:0)}
+form.addEventListener('submit',function(e){
+  e.preventDefault();var v=data(),m='',f=null,n=v.tel.replace(/[^0-9０-９]/g,'');
+  if(!v.date){m='日にちを選んでください。';f=$('grid')}
+  else if(v.hour===null){m='時間を選んでください。';f=$('tw')}
+  else if(!v.who){m='家族が申し込むか、自分の家に来てほしいかを選んでください。';f=form.elements.who[0]}
+  else if(!v.name){m='お名前を書いてください。';f=form.elements.name}
+  else if(n.length<10||n.length>11){m='お電話番号を、市外局番から書いてください。';f=form.elements.tel}
+  else if(!v.town){m='伺う町の名前を書いてください。';f=form.elements.town}
+  $('err').textContent=m;
+  if(m){f.scrollIntoView({block:'center'});if(f.focus)f.focus({preventScroll:true});return}
+  $('err2').textContent='';table('sum',rows(v));buttons(v);show('chk');
+});
+$('back').onclick=function(){show('form')};
+function text(v){return'【訪問の予約】\n'+rows(v).slice(0,3).concat(rows(v).slice(4,9)).map(function(x){return x[0]+'：'+x[1]}).join('\n')}
+function link(cls,href,t){var a=document.createElement('a');a.className='go '+cls;a.href=href;a.textContent=t;return a}
+function manual(v,box){
+  var p=document.createElement('p');p.style.margin='16px 0 0';p.textContent='下のボタンを押すと、この内容が入ったLINEかメールが開きます。そのまま送ってください。送るまでは、申し込みになりません。';box.appendChild(p);
+  box.appendChild(link('line','https://line.me/R/oaMessage/%40552tcwxn/?'+encodeURIComponent(text(v)),'LINEで送る'));
+  box.appendChild(link('sub','mailto:okozukae@gmail.com?subject='+encodeURIComponent('訪問の予約')+'&body='+encodeURIComponent(text(v).replace(/\n/g,'\r\n')),'メールで送る'));
+}
+function buttons(v){
+  var box=$('send');box.textContent='';
+  if(!API||!live){manual(v,box);return}
+  var b=document.createElement('button');b.type='button';b.className='go';b.textContent='この内容で申し込む';box.appendChild(b);
+  b.onclick=function(){
+    b.disabled=true;b.textContent='送っています…';$('err2').textContent='';
+    fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(v)}).then(function(r){return r.json()}).then(function(r){
+      if(r.ok){table('sum2',rows(v).slice(0,3));show('fin');return}
+      if(r.code==='taken'||r.code==='closed'){return load().then(function(){sel={d:null,h:null};draw();times();show('form');$('err').textContent='申しわけありません。その時間は、いま受けられなくなりました。ほかの日にちか時間を選んでください。'})}
+      throw new Error(r.code||'ng');
+    }).catch(function(){box.textContent='';$('err2').textContent='うまく送れませんでした。LINEかメールで送ってください。';manual(v,box)});
+  };
+}
+function load(){
+  if(!API)return Promise.resolve();
+  var c=window.AbortController?new AbortController():null,w=setTimeout(function(){if(c)c.abort()},12000);
+  $('st').textContent='空いている時間を確かめています…';$('st').hidden=false;
+  return fetch(API,c?{signal:c.signal}:{}).then(function(r){return r.json()}).then(function(r){if(!r||!r.busy)throw 0;busy=r.busy;live=true}).catch(function(){live=false}).then(function(){clearTimeout(w);$('st').hidden=true});
+}
+function start(){var f=firstOpen();if(f)view=new Date(Date.UTC(f.getUTCFullYear(),f.getUTCMonth(),1));draw()}
+if(key(jst())>='2027-07-01')[].forEach.call(form.querySelectorAll('input[data-q]'),function(e){e.parentNode.querySelector('em').textContent=e.dataset.q});
+start();load().then(function(){if(sel.d&&!canDay(new Date(sel.d+'T00:00:00Z'))){sel={d:null,h:null}}else if(sel.d&&sel.h!==null&&free(sel.d).indexOf(sel.h)<0)sel.h=null;draw();times()});
+})();
+</script>
+</body>
+</html>
