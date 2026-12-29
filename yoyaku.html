@@ -153,10 +153,10 @@ a.go.sub,button.go.sub{background:#fff;color:var(--green);border:2px solid var(-
 <script>
 (function(){
 'use strict';
-// 予約をカレンダーに入れる受け口（Google Apps Script のURL）。空のあいだは、LINEかメールで送ってもらう
-var API='';
+// 予約をカレンダーに入れる受け口（Google Apps Script のURL）。つながらないときは、LINEかメールで送ってもらう
+var API='https://script.google.com/macros/s/AKfycbz4SpWWJ0Z0fY-oG5IWc1_VeLtd9GNykxozyaFpP5IqgHAIBHydFuepgs8pxFJErjGY/exec';
 // 伺えない日（受け口につながらないときに使う控え）
-var CLOSED=['2027-01-10','2027-01-11'];
+var CLOSED=['2027-01-10','2027-01-11','2027-01-24','2027-02-14'];
 var FIRST=9,LAST=15,MAXDAYS=60,WEEKDAY_AHEAD=14,SUN_CUTOFF=17;
 var W=['日','月','火','水','木','金','土'];
 var $=function(id){return document.getElementById(id)};
